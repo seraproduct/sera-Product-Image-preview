@@ -14,5 +14,5 @@ pattern = "seraproduct.com/product*"
 zone_name = "seraproduct.com"
 
 [[routes]]
-pattern = "*.seraproduct.com/product*"
+pattern = "www.seraproduct.com/product*"
 zone_name = "seraproduct.com"
